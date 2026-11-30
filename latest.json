@@ -1,12 +1,12 @@
 {
-  "version": "1.0.15",
-  "released_at": "2026-11-30T05:57:41.426Z",
-  "notes": "Missed calls from unknown numbers get a Save contact button; alerts say who commented or assigned and open the item.",
+  "version": "1.0.17",
+  "released_at": "2026-11-30T06:22:14.785Z",
+  "notes": "Talk runs in the background: ⌥⌘Space talks to Prometheus without bringing the window forward, and the menu bar shows when it's listening. Help shows update progress.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.15-arm64-mac.zip",
-      "sha512": "2U8YG11HiJP0hPIhzp0MbYYi3KRLd/KzzlGZA7eqIOeCGt7dlMOJE9tcjl3EcSQJVDFJxt8IWMC3OsR4qNHMcQ==",
-      "size": 97405928
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.17-arm64-mac.zip",
+      "sha512": "u4wFVrsELzDyqC8iJxTbo/NToNH1p04Fpis2EM2/mNGlV38jOiUAT+c4lDW4zBnh/llCVFmb+uBj0LGhHJPYyg==",
+      "size": 97411068
     }
   }
 }
