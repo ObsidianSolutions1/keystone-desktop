@@ -1,12 +1,12 @@
 {
-  "version": "1.0.20",
-  "released_at": "2026-11-30T10:37:38.109Z",
-  "notes": "Quick to-do: ⌃⌥⌘T opens a small box that adds to your To-dos. Alerts you set to Sound off arrive silently.",
+  "version": "1.0.22",
+  "released_at": "2026-11-30T17:31:50.651Z",
+  "notes": "Reopens the page you were on after an update or restart (no more workspace chooser). Quick to-do: type @Tim to give it to Tim. KEYSTONE Browser: site packs by position, link a page to a record.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.20-arm64-mac.zip",
-      "sha512": "i2GU95cbNL29DiY5yz430qjNy95/XNV6Mi7xmvaMIw+km9MrqrEpxCxhOdqI4jfS1xKxU5JFyJdTuvzKANb52g==",
-      "size": 97415251
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.22-arm64-mac.zip",
+      "sha512": "h38QA6rpVeGllQTOmSufb1aHtsgwgB72tGyOCi32Whe2J4vy+W1TUAHOOuJz9QmbKbFUsctZXU+WsH4TDX4m/Q==",
+      "size": 97415666
     }
   }
 }
