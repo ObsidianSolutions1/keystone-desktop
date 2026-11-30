@@ -1,12 +1,12 @@
 {
-  "version": "1.0.17",
-  "released_at": "2026-11-30T06:22:14.785Z",
-  "notes": "Talk runs in the background: ⌥⌘Space talks to Prometheus without bringing the window forward, and the menu bar shows when it's listening. Help shows update progress.",
+  "version": "1.0.20",
+  "released_at": "2026-11-30T10:37:38.109Z",
+  "notes": "Quick to-do: ⌃⌥⌘T opens a small box that adds to your To-dos. Alerts you set to Sound off arrive silently.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.17-arm64-mac.zip",
-      "sha512": "u4wFVrsELzDyqC8iJxTbo/NToNH1p04Fpis2EM2/mNGlV38jOiUAT+c4lDW4zBnh/llCVFmb+uBj0LGhHJPYyg==",
-      "size": 97411068
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.20-arm64-mac.zip",
+      "sha512": "i2GU95cbNL29DiY5yz430qjNy95/XNV6Mi7xmvaMIw+km9MrqrEpxCxhOdqI4jfS1xKxU5JFyJdTuvzKANb52g==",
+      "size": 97415251
     }
   }
 }
