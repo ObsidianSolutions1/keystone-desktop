@@ -1,12 +1,12 @@
 {
-  "version": "1.0.14",
-  "released_at": "2026-11-30T05:46:48.159Z",
-  "notes": "Updates itself from now on (Help › Check for Updates…). KEYSTONE Browser (save page to Drive, blocked sites, find in page, tabs restored), Go live, screen recording.",
+  "version": "1.0.15",
+  "released_at": "2026-11-30T05:57:41.426Z",
+  "notes": "Missed calls from unknown numbers get a Save contact button; alerts say who commented or assigned and open the item.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.14-arm64-mac.zip",
-      "sha512": "qo7cayC7QT9wA+6lxGFDmsMNp/xR2gFSFN6DKsGB9JdIEQ8W18z/YeKjJBjZElu+BLX9/+alyveq3sx/mNa/RQ==",
-      "size": 97405768
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.15-arm64-mac.zip",
+      "sha512": "2U8YG11HiJP0hPIhzp0MbYYi3KRLd/KzzlGZA7eqIOeCGt7dlMOJE9tcjl3EcSQJVDFJxt8IWMC3OsR4qNHMcQ==",
+      "size": 97405928
     }
   }
 }
