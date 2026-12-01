@@ -1,12 +1,12 @@
 {
-  "version": "1.0.22",
-  "released_at": "2026-11-30T17:31:50.651Z",
-  "notes": "Reopens the page you were on after an update or restart (no more workspace chooser). Quick to-do: type @Tim to give it to Tim. KEYSTONE Browser: site packs by position, link a page to a record.",
+  "version": "1.0.24",
+  "released_at": "2026-12-01T00:59:17.557Z",
+  "notes": "Employee oversight: records the whole computer while the app is open when your organization's owner switches it on (notice first; ● Work activity recorded in the menu bar).",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.22-arm64-mac.zip",
-      "sha512": "h38QA6rpVeGllQTOmSufb1aHtsgwgB72tGyOCi32Whe2J4vy+W1TUAHOOuJz9QmbKbFUsctZXU+WsH4TDX4m/Q==",
-      "size": 97415666
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.24-arm64-mac.zip",
+      "sha512": "x+hdQsblul4jtSa/A4IJPDJrl9BRqXH9O7VHHEqet3Jb6nkuRUDoLgygMsrV62d+fQmsk2hOzt1y8QUoQBYhNw==",
+      "size": 97420144
     }
   }
 }
