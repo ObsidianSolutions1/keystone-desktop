@@ -1,12 +1,12 @@
 {
-  "version": "1.0.25",
-  "released_at": "2026-12-01T02:08:06.053Z",
-  "notes": "Mac alerts for a draft that is ready to send now carry an Approve & send button (opens the Hub card with the send counting down — 3-second Undo).",
+  "version": "1.0.29",
+  "released_at": "2026-12-03T05:39:08.109Z",
+  "notes": "Browser: bookmark folders, a + to add bookmarks, Day/Night switch and night pages.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.25-arm64-mac.zip",
-      "sha512": "BZQ2dYZ8cpXBGjQXKV+8bZ1SiAshY9xiI/CWKA6gFDERqxjWZlqQCvEzwJUMAdmWkQ8V2hkDCud7xPA1LGyzwQ==",
-      "size": 97420434
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.29-arm64-mac.zip",
+      "sha512": "9RtiHPEfA3LQzYGtRVK3rBzWNPmDyoC5+9C5s8iumJvUNE/1UbLUZ9cz6ov/D1+Z0ZmIBfx4QSaHrp3bwuerXQ==",
+      "size": 97607674
     }
   }
 }
