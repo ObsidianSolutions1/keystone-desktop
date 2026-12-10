@@ -1,20 +1,20 @@
 {
-  "version": "1.0.33",
-  "released_at": "2026-12-06T01:23:38.546Z",
-  "notes": "Right-click Browser in the left menu \u2192 Open in new window opens a new KEYSTONE Browser window.",
+  "version": "1.0.34",
+  "released_at": "2026-12-10T23:24:25.052Z",
+  "notes": "Windows app updates itself like the Mac app (restart to update)",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.33-arm64-mac.zip",
-      "sha512": "gMwAT9aAqvLma4qC2yxNiutGu83jcqduQ+UmSXSdf2Cg7GRu0TOgktgQZqsoOvBiFtQNh5d6Gc2r/gfUFWl3VA==",
-      "size": 97612818
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.34-arm64-mac.zip",
+      "sha512": "zeLD93Gm0AR70cHg5tdnche+n5iTuAt1Bn7U7GKhmglBwn8PUb4sR33oUVB3CY1jLg994ob1oNtbDtifIxPBPQ==",
+      "size": 97613484
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.33",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.33.exe",
-      "sha512": "bTvCqvodgRVXg0n8630UO/VUuO7lfzb+nY2gqHKi7Bm5GThglIaw8WoVldPCr7sG2+deBNYaTWLKcyS/gl1LRg==",
-      "size": 94329024
+      "version": "1.0.34",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.34.exe",
+      "sha512": "infwaRrDbdTYVO7I0xP+yiavbmUWA0V08qn2YRKeCSFoZds3S7mp20KAbKGmxqQc5Mi5K25UbNzadyn4559y2Q==",
+      "size": 94329617
     }
   }
 }
