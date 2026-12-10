@@ -1,12 +1,20 @@
 {
   "version": "1.0.33",
   "released_at": "2026-12-06T01:23:38.546Z",
-  "notes": "Right-click Browser in the left menu → Open in new window opens a new KEYSTONE Browser window.",
+  "notes": "Right-click Browser in the left menu \u2192 Open in new window opens a new KEYSTONE Browser window.",
   "mac": {
     "arm64": {
       "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.33-arm64-mac.zip",
       "sha512": "gMwAT9aAqvLma4qC2yxNiutGu83jcqduQ+UmSXSdf2Cg7GRu0TOgktgQZqsoOvBiFtQNh5d6Gc2r/gfUFWl3VA==",
       "size": 97612818
+    }
+  },
+  "win": {
+    "x64": {
+      "version": "1.0.33",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.33.exe",
+      "sha512": "bTvCqvodgRVXg0n8630UO/VUuO7lfzb+nY2gqHKi7Bm5GThglIaw8WoVldPCr7sG2+deBNYaTWLKcyS/gl1LRg==",
+      "size": 94329024
     }
   }
 }
