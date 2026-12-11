@@ -1,12 +1,12 @@
 {
-  "version": "1.0.35",
-  "released_at": "2026-12-11T21:42:04.183Z",
-  "notes": "Mac updates can't leave KEYSTONE damaged: the new version is checked whole, sealed on your Mac, and the old one is put back if anything fails",
+  "version": "1.0.36",
+  "released_at": "2026-12-11T22:14:00.822Z",
+  "notes": "Mac app sealed with Apple's signing tool on a Mac: a fresh download no longer reads as damaged; safe updates with rollback",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.35-arm64-mac.zip",
-      "sha512": "veNAj970VR9PhjEm+0ZfVV0jLmdAyUHqZN/gcMpyAEgVtXTNXwIGHyLrlmhVtW4R1SEYOh8QwmnC4qdQGeQMPA==",
-      "size": 97614133
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.36-arm64-mac.zip",
+      "sha512": "iJT3ThMhjP63gOBFIE5mtZLTCtHS97Sp/yyERPlq/SMg5DvH+1x1IcnJVboFDsZeFD79RO+vXfK7xqMguTsyGw==",
+      "size": 99936698
     }
   },
   "win": {
