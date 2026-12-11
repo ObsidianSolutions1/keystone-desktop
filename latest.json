@@ -1,12 +1,12 @@
 {
-  "version": "1.0.34",
-  "released_at": "2026-12-10T23:24:25.052Z",
-  "notes": "Windows app updates itself like the Mac app (restart to update)",
+  "version": "1.0.35",
+  "released_at": "2026-12-11T21:42:04.183Z",
+  "notes": "Mac updates can't leave KEYSTONE damaged: the new version is checked whole, sealed on your Mac, and the old one is put back if anything fails",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.34-arm64-mac.zip",
-      "sha512": "zeLD93Gm0AR70cHg5tdnche+n5iTuAt1Bn7U7GKhmglBwn8PUb4sR33oUVB3CY1jLg994ob1oNtbDtifIxPBPQ==",
-      "size": 97613484
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.35-arm64-mac.zip",
+      "sha512": "veNAj970VR9PhjEm+0ZfVV0jLmdAyUHqZN/gcMpyAEgVtXTNXwIGHyLrlmhVtW4R1SEYOh8QwmnC4qdQGeQMPA==",
+      "size": 97614133
     }
   },
   "win": {
