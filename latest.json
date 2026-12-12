@@ -1,15 +1,15 @@
 {
-  "version": "1.0.37",
-  "released_at": "2026-12-12T01:05:07.092Z",
-  "notes": "Signed by Obsidian Solutions Holdings LLC and notarized by Apple: KEYSTONE opens on any Mac with no Privacy & Security steps",
+  "version": "1.0.38",
+  "released_at": "2026-12-12T02:18:13.677Z",
+  "notes": "Offers to move KEYSTONE into Applications when opened from the installer",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.37-arm64-mac.zip",
-      "sha512": "XB5VLRFsrPVVzGvz8xfINa7mcfMtjUN/Q/zCz1PdIi/yAjuKqZoGRwoi5C5maYPcncGhcuOwA1/eiFQmAZGbHg==",
-      "size": 99867975,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.38-arm64-mac.zip",
+      "sha512": "T6z/FUh+mv0OcBwGKjaqDgIl1/jMERLb4Poy971HzQ4PrRYkT4wRHOU5RC6h437UkaZoauvUvAcabLW+fl+93w==",
+      "size": 99868359,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.37-arm64.dmg",
-        "size": 73635372
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.38-arm64.dmg",
+        "size": 73635765
       }
     }
   },
