@@ -1,15 +1,15 @@
 {
-  "version": "1.0.36",
-  "released_at": "2026-12-11T22:14:00.822Z",
-  "notes": "Mac app sealed with Apple's signing tool on a Mac: a fresh download no longer reads as damaged; safe updates with rollback",
+  "version": "1.0.37",
+  "released_at": "2026-12-12T01:05:07.092Z",
+  "notes": "Signed by Obsidian Solutions Holdings LLC and notarized by Apple: KEYSTONE opens on any Mac with no Privacy & Security steps",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.36-arm64-mac.zip",
-      "sha512": "iJT3ThMhjP63gOBFIE5mtZLTCtHS97Sp/yyERPlq/SMg5DvH+1x1IcnJVboFDsZeFD79RO+vXfK7xqMguTsyGw==",
-      "size": 99936698,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.37-arm64-mac.zip",
+      "sha512": "XB5VLRFsrPVVzGvz8xfINa7mcfMtjUN/Q/zCz1PdIi/yAjuKqZoGRwoi5C5maYPcncGhcuOwA1/eiFQmAZGbHg==",
+      "size": 99867975,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.36-arm64.dmg",
-        "size": 73731449
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.37-arm64.dmg",
+        "size": 73635372
       }
     }
   },
