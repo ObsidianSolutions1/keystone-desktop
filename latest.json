@@ -1,15 +1,15 @@
 {
-  "version": "1.0.38",
-  "released_at": "2026-12-12T02:18:13.677Z",
-  "notes": "Offers to move KEYSTONE into Applications when opened from the installer",
+  "version": "1.0.39",
+  "released_at": "2026-12-12T05:28:52.196Z",
+  "notes": "Phone, text and email links open your computer's own app. Portal links clicked while a portal is open now switch.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.38-arm64-mac.zip",
-      "sha512": "T6z/FUh+mv0OcBwGKjaqDgIl1/jMERLb4Poy971HzQ4PrRYkT4wRHOU5RC6h437UkaZoauvUvAcabLW+fl+93w==",
-      "size": 99868359,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.39-arm64-mac.zip",
+      "sha512": "003BL8jOVk+VH+e9GiA/1SGUa7SpXlepxztTfacsw+NtZPk2ZO9kdk7A0YKwWMy5rvfAZfol+VdBIyKNWKlenQ==",
+      "size": 99868655,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.38-arm64.dmg",
-        "size": 73635765
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.39-arm64.dmg",
+        "size": 73629228
       }
     }
   },

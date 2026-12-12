@@ -3,7 +3,7 @@
 KEYSTONE is the business work platform from Obsidian Solutions Holdings LLC (https://app.obsidiansolutions.global).
 This repository only hosts the desktop app's downloads; the source lives in the private product repository.
 
-**Download (Mac, Apple silicon):** [KEYSTONE-1.0.38-arm64.dmg](https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.38-arm64.dmg) — open it and drag KEYSTONE onto Applications.
+**Download (Mac, Apple silicon):** [KEYSTONE-1.0.39-arm64.dmg](https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.39-arm64.dmg) — open it and drag KEYSTONE onto Applications.
 
 **Download (Windows 10/11, 64-bit):** [KEYSTONE-Setup-1.0.34.exe](https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.34.exe) — run it; KEYSTONE installs for you and opens. Step-by-step pictures for the first install: https://app.obsidiansolutions.global/download/windows
 
