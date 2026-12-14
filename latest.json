@@ -1,15 +1,15 @@
 {
-  "version": "1.0.39",
-  "released_at": "2026-12-12T05:28:52.196Z",
-  "notes": "Phone, text and email links open your computer's own app. Portal links clicked while a portal is open now switch.",
+  "version": "1.0.40",
+  "released_at": "2026-12-14T19:49:47.542Z",
+  "notes": "Screen share lets you pick the entire screen, a window, or this KEYSTONE window. Browser address suggestions drop below the bar at full width.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.39-arm64-mac.zip",
-      "sha512": "003BL8jOVk+VH+e9GiA/1SGUa7SpXlepxztTfacsw+NtZPk2ZO9kdk7A0YKwWMy5rvfAZfol+VdBIyKNWKlenQ==",
-      "size": 99868655,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.40-arm64-mac.zip",
+      "sha512": "eyNr4MBruASZaJhWjDDtdilu5AIZ7llWe/lQAH2MLANSZVRNHzJgUX6hfk7gwRqLeB6na8xB3NWn2OzKA8WO0Q==",
+      "size": 99873519,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.39-arm64.dmg",
-        "size": 73629228
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.40-arm64.dmg",
+        "size": 73622184
       }
     }
   },
