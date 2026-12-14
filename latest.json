@@ -1,15 +1,15 @@
 {
-  "version": "1.0.40",
-  "released_at": "2026-12-14T19:49:47.542Z",
-  "notes": "Screen share lets you pick the entire screen, a window, or this KEYSTONE window. Browser address suggestions drop below the bar at full width.",
+  "version": "1.0.41",
+  "released_at": "2026-12-14T20:38:53.947Z",
+  "notes": "App updates now show a Restart to update bar inside KEYSTONE. Screen share: entire screen, a window, or this KEYSTONE window.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.40-arm64-mac.zip",
-      "sha512": "eyNr4MBruASZaJhWjDDtdilu5AIZ7llWe/lQAH2MLANSZVRNHzJgUX6hfk7gwRqLeB6na8xB3NWn2OzKA8WO0Q==",
-      "size": 99873519,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.41-arm64-mac.zip",
+      "sha512": "Y02ILkCUVl37SgdDGOWbTBoKNxLhu2mU/04clgXooBrWcngruhUySfy5HUqnW7LUjCz7mDFPVO2AFFdlhx6/nQ==",
+      "size": 99873751,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.40-arm64.dmg",
-        "size": 73622184
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.41-arm64.dmg",
+        "size": 73623225
       }
     }
   },
