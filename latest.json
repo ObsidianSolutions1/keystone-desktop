@@ -1,15 +1,15 @@
 {
-  "version": "1.0.41",
-  "released_at": "2026-12-14T20:38:53.947Z",
-  "notes": "App updates now show a Restart to update bar inside KEYSTONE. Screen share: entire screen, a window, or this KEYSTONE window.",
+  "version": "1.0.42",
+  "released_at": "2026-12-14T21:06:54.785Z",
+  "notes": "An Updates menu beside Help, and an Update available button beside Prometheus with a download bar.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.41-arm64-mac.zip",
-      "sha512": "Y02ILkCUVl37SgdDGOWbTBoKNxLhu2mU/04clgXooBrWcngruhUySfy5HUqnW7LUjCz7mDFPVO2AFFdlhx6/nQ==",
-      "size": 99873751,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.42-arm64-mac.zip",
+      "sha512": "nA4cHH6erWxKgmHrue7vgWp3IHZHpI7jA4F3MA+pqrBJHqLyBVyenviZJJnD6Oj9/wGvAO+yzPGZ0KEDnBAOlg==",
+      "size": 99874228,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.41-arm64.dmg",
-        "size": 73623225
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.42-arm64.dmg",
+        "size": 73629872
       }
     }
   },
