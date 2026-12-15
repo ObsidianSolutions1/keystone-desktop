@@ -1,24 +1,24 @@
 {
-  "version": "1.0.44",
-  "released_at": "2026-12-15T05:32:23.936Z",
-  "notes": "Bookmarks: choose who can see each one (just you, everyone, or teams, user types and people). Right-click the bookmarks bar for the same choices as +.",
+  "version": "1.0.45",
+  "released_at": "2026-12-15T07:10:54.332Z",
+  "notes": "Bookmarks bar drag and drop: move folders and bookmarks side to side, drop a bookmark or a folder into a folder, and drag inside an open folder or out of it.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.44-arm64-mac.zip",
-      "sha512": "/viPyDHHYjbM2PE0zuKv8W6H9rp1hxx1H+yVVzSa78nJ1sCQKcEgotC3ox/mHOidNfIPs2xROJOoc9pHbTvswQ==",
-      "size": 99878740,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.45-arm64-mac.zip",
+      "sha512": "sImoK4Q7Qi+Trh+yMXo3ye3LSawrR568uChdviJiFUKUcJNE82cnss/VPGHVDqetG7KmCjacxpTGsc4FZK7vPg==",
+      "size": 99883736,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.44-arm64.dmg",
-        "size": 73645244
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.45-arm64.dmg",
+        "size": 73653692
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.44",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.44.exe",
-      "sha512": "gcbmbKE+4s6Ww2gEhwJEuQyoIHNzTyUHYO1reTDTloeVMoO7iga0IRTfLMPbmlAwIw2FIMQlsLVj1rYtp3mmvg==",
-      "size": 94340382
+      "version": "1.0.45",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.45.exe",
+      "sha512": "WSRJ6KkWPGAAq2SGx5DAHEFd2K5pBbxnMSDrmw3so4qoH9s6uOAWP8nW9MHrO/SCsYi85Tco1m0XWbMwANLH1g==",
+      "size": 94344328
     }
   }
 }
