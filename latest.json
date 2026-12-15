@@ -1,24 +1,24 @@
 {
-  "version": "1.0.42",
-  "released_at": "2026-12-14T21:06:54.785Z",
-  "notes": "An Updates menu beside Help, and an Update available button beside Prometheus with a download bar.",
+  "version": "1.0.43",
+  "released_at": "2026-12-15T04:51:28.868Z",
+  "notes": "Bookmarks like Chrome: the star opens a card to name the bookmark and pick its folder; right-click a bookmark to rename or move it; folders can be renamed; + makes a new folder.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.42-arm64-mac.zip",
-      "sha512": "nA4cHH6erWxKgmHrue7vgWp3IHZHpI7jA4F3MA+pqrBJHqLyBVyenviZJJnD6Oj9/wGvAO+yzPGZ0KEDnBAOlg==",
-      "size": 99874228,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.43-arm64-mac.zip",
+      "sha512": "dXyAmnQQJAdrBfnK1rjU5RIJOyOOXnBRJHSJoBVlVjSUAng0qqf8kH3q7d5zyoIxPAwNjtW8InYC/SAsX6iJig==",
+      "size": 99877307,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.42-arm64.dmg",
-        "size": 73629872
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.43-arm64.dmg",
+        "size": 73629880
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.42",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.42.exe",
-      "sha512": "NyvMVnF9m+PRUjCFQiTw1dqDZ/jJGzMl7HnTWvNubHtwHC4fgpOlx3oBOhQQ8hZUI568MHJIMQHJupbN6qNZww==",
-      "size": 94336598
+      "version": "1.0.43",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.43.exe",
+      "sha512": "4Tfz54upb3AJhUInTzBZIbxT1dWBFPp83Q+czaFa/eaRS4OQEyXQcgfW35y0dtg3a6EMaz+hrZo49KqNsuUUKQ==",
+      "size": 94338962
     }
   }
 }
