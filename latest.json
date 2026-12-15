@@ -1,24 +1,24 @@
 {
-  "version": "1.0.45",
-  "released_at": "2026-12-15T07:10:54.332Z",
-  "notes": "Bookmarks bar drag and drop: move folders and bookmarks side to side, drop a bookmark or a folder into a folder, and drag inside an open folder or out of it.",
+  "version": "1.0.47",
+  "released_at": "2026-12-15T17:53:07.454Z",
+  "notes": "Fixes buttons that stopped responding (an invisible browser layer could sit over pages like Comms). Bookmark folders stay when emptied; New folder starts empty.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.45-arm64-mac.zip",
-      "sha512": "sImoK4Q7Qi+Trh+yMXo3ye3LSawrR568uChdviJiFUKUcJNE82cnss/VPGHVDqetG7KmCjacxpTGsc4FZK7vPg==",
-      "size": 99883736,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.47-arm64-mac.zip",
+      "sha512": "yBwFt4YELWfoAR1w1BGzEkr8Q/BmDHeH5lI72XuxgSG0lSsxuyc4eSampef+a/akpywfHF3L2tRETwzmRYSqQA==",
+      "size": 99884699,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.45-arm64.dmg",
-        "size": 73653692
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.47-arm64.dmg",
+        "size": 73661448
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.45",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.45.exe",
-      "sha512": "WSRJ6KkWPGAAq2SGx5DAHEFd2K5pBbxnMSDrmw3so4qoH9s6uOAWP8nW9MHrO/SCsYi85Tco1m0XWbMwANLH1g==",
-      "size": 94344328
+      "version": "1.0.47",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.47.exe",
+      "sha512": "wGFp0jm83SK1QKDdkIpfUOifC/CysJ/hQPlUYqxFX0mhMmi1tkokVjrJ6Pz5oT3SigVDzcqRXJDmwUwplGc2HQ==",
+      "size": 94345020
     }
   }
 }
