@@ -1,24 +1,24 @@
 {
-  "version": "1.0.43",
-  "released_at": "2026-12-15T04:51:28.868Z",
-  "notes": "Bookmarks like Chrome: the star opens a card to name the bookmark and pick its folder; right-click a bookmark to rename or move it; folders can be renamed; + makes a new folder.",
+  "version": "1.0.44",
+  "released_at": "2026-12-15T05:32:23.936Z",
+  "notes": "Bookmarks: choose who can see each one (just you, everyone, or teams, user types and people). Right-click the bookmarks bar for the same choices as +.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.43-arm64-mac.zip",
-      "sha512": "dXyAmnQQJAdrBfnK1rjU5RIJOyOOXnBRJHSJoBVlVjSUAng0qqf8kH3q7d5zyoIxPAwNjtW8InYC/SAsX6iJig==",
-      "size": 99877307,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.44-arm64-mac.zip",
+      "sha512": "/viPyDHHYjbM2PE0zuKv8W6H9rp1hxx1H+yVVzSa78nJ1sCQKcEgotC3ox/mHOidNfIPs2xROJOoc9pHbTvswQ==",
+      "size": 99878740,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.43-arm64.dmg",
-        "size": 73629880
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.44-arm64.dmg",
+        "size": 73645244
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.43",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.43.exe",
-      "sha512": "4Tfz54upb3AJhUInTzBZIbxT1dWBFPp83Q+czaFa/eaRS4OQEyXQcgfW35y0dtg3a6EMaz+hrZo49KqNsuUUKQ==",
-      "size": 94338962
+      "version": "1.0.44",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.44.exe",
+      "sha512": "gcbmbKE+4s6Ww2gEhwJEuQyoIHNzTyUHYO1reTDTloeVMoO7iga0IRTfLMPbmlAwIw2FIMQlsLVj1rYtp3mmvg==",
+      "size": 94340382
     }
   }
 }
