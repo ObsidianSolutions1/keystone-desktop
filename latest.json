@@ -15,10 +15,10 @@
   },
   "win": {
     "x64": {
-      "version": "1.0.34",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.34.exe",
-      "sha512": "infwaRrDbdTYVO7I0xP+yiavbmUWA0V08qn2YRKeCSFoZds3S7mp20KAbKGmxqQc5Mi5K25UbNzadyn4559y2Q==",
-      "size": 94329617
+      "version": "1.0.42",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.42.exe",
+      "sha512": "NyvMVnF9m+PRUjCFQiTw1dqDZ/jJGzMl7HnTWvNubHtwHC4fgpOlx3oBOhQQ8hZUI568MHJIMQHJupbN6qNZww==",
+      "size": 94336598
     }
   }
 }
