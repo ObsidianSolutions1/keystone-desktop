@@ -1,24 +1,24 @@
 {
-  "version": "1.0.48",
-  "released_at": "2026-12-16T20:52:26.987Z",
-  "notes": "Browser windows: Window 1, Window 2\u2026 each with its own tabs (rename, drag to reorder, drop a tab on a window to move it); bookmark folders stay open while you right-click inside them.",
+  "version": "1.0.49",
+  "released_at": "2026-12-16T22:21:34.355Z",
+  "notes": "Browser windows get colors; save a window as a site pack or open a pack as a window; drag a tab off the strip to give it its own window.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.48-arm64-mac.zip",
-      "sha512": "Clv6Jfcezxa4NiR3ItO0d8gR+o3mW/K2mAuoBhtPCD3tp5sdnMp0Pdu6mFEMlXYWET0lkp+pq5NBwcxzK/VoLA==",
-      "size": 99888198,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.49-arm64-mac.zip",
+      "sha512": "MgIxVKWDrZOAYrfOIBrSeGoQSYPhBmPE4his0NvODjHXyKiG48+ULSDomf4vs/URKEbX2aFXAV8CkJcomyOaJw==",
+      "size": 99888745,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.48-arm64.dmg",
-        "size": 73663013
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.49-arm64.dmg",
+        "size": 73684993
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.48",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.48.exe",
-      "sha512": "89p7bztSzmYFfYSqCaDlWWu/DI/wntraAy1SGMUaLm6STmyVU+eJIIJ/R0X918v8eZbdSxhTdg1K5AerNDTa3w==",
-      "size": 94347956
+      "version": "1.0.49",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.49.exe",
+      "sha512": "VZ/LoL0BOeY8f+ZD8kzPWjvXEmY4kTaJ0qXGF+Z1XHFuaWLAZn6tq6tWxkPyX6ZUTekK9CTvtyuywD/s7TiOfA==",
+      "size": 94348446
     }
   }
 }
