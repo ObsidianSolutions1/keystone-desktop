@@ -1,24 +1,24 @@
 {
-  "version": "1.0.47",
-  "released_at": "2026-12-15T17:53:07.454Z",
-  "notes": "Fixes buttons that stopped responding (an invisible browser layer could sit over pages like Comms). Bookmark folders stay when emptied; New folder starts empty.",
+  "version": "1.0.48",
+  "released_at": "2026-12-16T20:52:26.987Z",
+  "notes": "Browser windows: Window 1, Window 2\u2026 each with its own tabs (rename, drag to reorder, drop a tab on a window to move it); bookmark folders stay open while you right-click inside them.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.47-arm64-mac.zip",
-      "sha512": "yBwFt4YELWfoAR1w1BGzEkr8Q/BmDHeH5lI72XuxgSG0lSsxuyc4eSampef+a/akpywfHF3L2tRETwzmRYSqQA==",
-      "size": 99884699,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.48-arm64-mac.zip",
+      "sha512": "Clv6Jfcezxa4NiR3ItO0d8gR+o3mW/K2mAuoBhtPCD3tp5sdnMp0Pdu6mFEMlXYWET0lkp+pq5NBwcxzK/VoLA==",
+      "size": 99888198,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.47-arm64.dmg",
-        "size": 73661448
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.48-arm64.dmg",
+        "size": 73663013
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.47",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.47.exe",
-      "sha512": "wGFp0jm83SK1QKDdkIpfUOifC/CysJ/hQPlUYqxFX0mhMmi1tkokVjrJ6Pz5oT3SigVDzcqRXJDmwUwplGc2HQ==",
-      "size": 94345020
+      "version": "1.0.48",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.48.exe",
+      "sha512": "89p7bztSzmYFfYSqCaDlWWu/DI/wntraAy1SGMUaLm6STmyVU+eJIIJ/R0X918v8eZbdSxhTdg1K5AerNDTa3w==",
+      "size": 94347956
     }
   }
 }
