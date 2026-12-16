@@ -1,24 +1,24 @@
 {
-  "version": "1.0.49",
-  "released_at": "2026-12-16T22:21:34.355Z",
-  "notes": "Browser windows get colors; save a window as a site pack or open a pack as a window; drag a tab off the strip to give it its own window.",
+  "version": "1.0.50",
+  "released_at": "2026-12-16T23:45:20.548Z",
+  "notes": "Right-click a red-underlined word to fix its spelling (suggestions, Add to dictionary, cut/copy/paste) in KEYSTONE and in Browser tabs.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.49-arm64-mac.zip",
-      "sha512": "MgIxVKWDrZOAYrfOIBrSeGoQSYPhBmPE4his0NvODjHXyKiG48+ULSDomf4vs/URKEbX2aFXAV8CkJcomyOaJw==",
-      "size": 99888745,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.50-arm64-mac.zip",
+      "sha512": "uKmZHUgVpv76BEKPMyZSnj3oq9G1U6vFipMmcCvEtOwa/f/BBlOIFfGJWttRS8TKcjvE7kV4dM84SehbmpxwZw==",
+      "size": 99889592,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.49-arm64.dmg",
-        "size": 73684993
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.50-arm64.dmg",
+        "size": 73685924
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.49",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.49.exe",
-      "sha512": "VZ/LoL0BOeY8f+ZD8kzPWjvXEmY4kTaJ0qXGF+Z1XHFuaWLAZn6tq6tWxkPyX6ZUTekK9CTvtyuywD/s7TiOfA==",
-      "size": 94348446
+      "version": "1.0.50",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.50.exe",
+      "sha512": "6zlYI9aNeGb6RbWWh4ff6G36AvzDXYcUy+EYKzWYJtyzjHx+coKTR+vEncHpAME0r+zP1rNb7u5TlXhEH6RBnQ==",
+      "size": 94349012
     }
   }
 }
