@@ -1,24 +1,24 @@
 {
-  "version": "1.0.51",
-  "released_at": "2026-12-17T02:34:41.087Z",
-  "notes": "Window buttons get room above and below; Browser windows close with \u00d7 and count up left to right; right-click spelling stays.",
+  "version": "1.0.52",
+  "released_at": "2026-12-17T19:12:56.274Z",
+  "notes": "Share a Browser window (or all of them) as one link \u2014 the \u29c9 left of the window boxes; shared links open as windows of their own.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.51-arm64-mac.zip",
-      "sha512": "JdQRSdiHmKJAK8Cgm29oPd07khHslDpcwTNJhAtrxDAq15yBY5bZhSyR22qMgGS1uRP3NWeNsF4E31hm9OtqAA==",
-      "size": 99889773,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.52-arm64-mac.zip",
+      "sha512": "IbPvd5jXJGNzvYVdYmadFyelmvWkSZ7J4PewvJNOc7BAQY5bviBMvVAkf0h6nlQIMKDAkr6FPp0tddSpPyPXWg==",
+      "size": 99891442,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.51-arm64.dmg",
-        "size": 73679485
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.52-arm64.dmg",
+        "size": 73679385
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.51",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.51.exe",
-      "sha512": "c2jWAZ0TBkHwPPFLjss9nJh7OIjupPOBcfh5dy/kY7vJ1Qq2V7/sW3aOIMBxCeUX1D2vd7ZRvpBVMiXhUoKYLw==",
-      "size": 94349300
+      "version": "1.0.52",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.52.exe",
+      "sha512": "TwvtUQ2Xn+0XFGjhOxuhNmNl8JzXLn2A1aIF3Rud3sExvIbqJtKqThbQWRKftWckt43sei/AruqFNQSPTCzObQ==",
+      "size": 94350616
     }
   }
 }
