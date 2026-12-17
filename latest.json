@@ -1,24 +1,24 @@
 {
-  "version": "1.0.50",
-  "released_at": "2026-12-16T23:45:20.548Z",
-  "notes": "Right-click a red-underlined word to fix its spelling (suggestions, Add to dictionary, cut/copy/paste) in KEYSTONE and in Browser tabs.",
+  "version": "1.0.51",
+  "released_at": "2026-12-17T02:34:41.087Z",
+  "notes": "Window buttons get room above and below; Browser windows close with \u00d7 and count up left to right; right-click spelling stays.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.50-arm64-mac.zip",
-      "sha512": "uKmZHUgVpv76BEKPMyZSnj3oq9G1U6vFipMmcCvEtOwa/f/BBlOIFfGJWttRS8TKcjvE7kV4dM84SehbmpxwZw==",
-      "size": 99889592,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.51-arm64-mac.zip",
+      "sha512": "JdQRSdiHmKJAK8Cgm29oPd07khHslDpcwTNJhAtrxDAq15yBY5bZhSyR22qMgGS1uRP3NWeNsF4E31hm9OtqAA==",
+      "size": 99889773,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.50-arm64.dmg",
-        "size": 73685924
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.51-arm64.dmg",
+        "size": 73679485
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.50",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.50.exe",
-      "sha512": "6zlYI9aNeGb6RbWWh4ff6G36AvzDXYcUy+EYKzWYJtyzjHx+coKTR+vEncHpAME0r+zP1rNb7u5TlXhEH6RBnQ==",
-      "size": 94349012
+      "version": "1.0.51",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.51.exe",
+      "sha512": "c2jWAZ0TBkHwPPFLjss9nJh7OIjupPOBcfh5dy/kY7vJ1Qq2V7/sW3aOIMBxCeUX1D2vd7ZRvpBVMiXhUoKYLw==",
+      "size": 94349300
     }
   }
 }
