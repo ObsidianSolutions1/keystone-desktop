@@ -1,24 +1,24 @@
 {
-  "version": "1.0.53",
-  "released_at": "2026-12-18T00:08:14.536Z",
-  "notes": "Close \u00d7 on Browser windows and tabs takes a near-miss click (4 px around the mark).",
+  "version": "1.0.54",
+  "released_at": "2026-12-18T01:26:01.722Z",
+  "notes": "Rename any bookmark folder (empty ones too); + and \u29c9 are easier to hit.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.53-arm64-mac.zip",
-      "sha512": "iXAy2iDEOyG8/piT7PbVQ2mv6LHiKsQwX3ir7T6apCsHxeP2mbG+UoZGvyDjzJXyHqjph8YSpdNLqnJVgo/W0w==",
-      "size": 99891599,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.54-arm64-mac.zip",
+      "sha512": "eX04OEt/oJzO84i/glSD0tGgxM0jYg+HduUESHinMSd0k1w1KB6XKLWzJ1XifXMjOiXtin8cizj+oViBTV9reQ==",
+      "size": 99891645,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.53-arm64.dmg",
-        "size": 73679345
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.54-arm64.dmg",
+        "size": 73678757
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.53",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.53.exe",
-      "sha512": "81kGjQWU/0ozV3FjaZYsIkKz6kF1HelpUXWvy0tZcrCiODiMLMDWi8z3H6alna45xgC7OxBsb/8WwaNLnMMFmw==",
-      "size": 94350742
+      "version": "1.0.54",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.54.exe",
+      "sha512": "mb8s6jEkN5yNB/bD7fVoDo4CSlJbJae3h7tpipR77+DLdtxMLCcfPT11kE+RLFezxc4Hecgrmv0+AGMOKEXnGg==",
+      "size": 94350756
     }
   }
 }
