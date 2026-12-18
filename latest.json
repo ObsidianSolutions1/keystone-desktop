@@ -1,24 +1,24 @@
 {
-  "version": "1.0.58",
-  "released_at": "2026-12-18T17:21:23.867Z",
-  "notes": "Passwords: bring them straight in from Chrome, Edge, Brave, Arc or Vivaldi on Mac and Windows; the Passwords window says what it found on your computer.",
+  "version": "1.0.59",
+  "released_at": "2026-12-18T17:49:09.121Z",
+  "notes": "Passwords: a \ud83d\udd11 button in the Browser's address bar, a 'Bring your passwords over' card on new tabs, and Google Password Manager opens in your own browser \u2014 KEYSTONE picks up the exported file by itself.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.58-arm64-mac.zip",
-      "sha512": "L4Y+U5tGLuMiwsP7h1R5WiLnLhMfYoYWvF0GeUZmA+Kh1FaFued7YWfkNwMXy6Lic3kG+qk5h/EzKBInTbOF3Q==",
-      "size": 100248597,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.59-arm64-mac.zip",
+      "sha512": "k4E+VwwxWYK7oRU5sX1ZbVg3EH32OKrtms0vwAlEKMvg5j3iPdRghbFfwqakw1zDM/FWFx6knBoT8qzeL/Y8mQ==",
+      "size": 100250866,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.58-arm64.dmg",
-        "size": 74071940
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.59-arm64.dmg",
+        "size": 74079160
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.58",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.58.exe",
-      "sha512": "ekzXMo7HxuEEuzfwVirr+144gbWoNh0N2RPHktTBLRldBFFsgtgmm2iQEBYWL7HhS7Er0FoEDHjyZeM0mTL8ng==",
-      "size": 94652783
+      "version": "1.0.59",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.59.exe",
+      "sha512": "wiPaOTugDUpOfMNlaKW3BupxzAMU5bbMzceFQhVazfTfuXsCdbAFkaPEONmHhJORCgnbDsPeDt56XDMRSatiJg==",
+      "size": 94654562
     }
   }
 }
