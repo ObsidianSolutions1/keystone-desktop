@@ -1,24 +1,24 @@
 {
-  "version": "1.0.57",
-  "released_at": "2026-12-18T09:12:20.664Z",
-  "notes": "Passwords in the KEYSTONE Browser: bring them in from Chrome or Google (File \u203a Passwords\u2026), and sign-ins offer to save and fill.",
+  "version": "1.0.58",
+  "released_at": "2026-12-18T17:21:23.867Z",
+  "notes": "Passwords: bring them straight in from Chrome, Edge, Brave, Arc or Vivaldi on Mac and Windows; the Passwords window says what it found on your computer.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.57-arm64-mac.zip",
-      "sha512": "TWeotvj7TQrpFJ/V4O6mGBHsZX6Pa+pEKp5BoFaQVuSL/cxPeuRNvqaaA6gnugyMR4AmHKjukD/nExw/3EWtLg==",
-      "size": 99904915,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.58-arm64-mac.zip",
+      "sha512": "L4Y+U5tGLuMiwsP7h1R5WiLnLhMfYoYWvF0GeUZmA+Kh1FaFued7YWfkNwMXy6Lic3kG+qk5h/EzKBInTbOF3Q==",
+      "size": 100248597,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.57-arm64.dmg",
-        "size": 73685797
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.58-arm64.dmg",
+        "size": 74071940
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.57",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.57.exe",
-      "sha512": "7zkRx8agKWcqiMG75en809mBFRkp8HOOR4jBwAzWCZQwxFncsblmn2fHYZw3kDc/19kbRpIxzBBn9NAOt5nBTg==",
-      "size": 94361700
+      "version": "1.0.58",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.58.exe",
+      "sha512": "ekzXMo7HxuEEuzfwVirr+144gbWoNh0N2RPHktTBLRldBFFsgtgmm2iQEBYWL7HhS7Er0FoEDHjyZeM0mTL8ng==",
+      "size": 94652783
     }
   }
 }
