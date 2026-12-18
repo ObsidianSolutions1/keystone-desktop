@@ -1,24 +1,24 @@
 {
-  "version": "1.0.54",
-  "released_at": "2026-12-18T01:26:01.722Z",
-  "notes": "Rename any bookmark folder (empty ones too); + and \u29c9 are easier to hit.",
+  "version": "1.0.55",
+  "released_at": "2026-12-18T02:46:20.286Z",
+  "notes": "KEYSTONE can now be your Mac's default web browser (File \u203a Make KEYSTONE Your Default Browser\u2026). Links from Mail, Slack and Messages open in a KEYSTONE tab; Google/Microsoft/Apple sign-ins go to Chrome or Safari.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.54-arm64-mac.zip",
-      "sha512": "eX04OEt/oJzO84i/glSD0tGgxM0jYg+HduUESHinMSd0k1w1KB6XKLWzJ1XifXMjOiXtin8cizj+oViBTV9reQ==",
-      "size": 99891645,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.55-arm64-mac.zip",
+      "sha512": "4F637JlIoSJAJdZvNKlXU2wT4AHgd65t+jbnlx4OfxX9rFhdXxByLaCEUVg/c7rqMbQrMZtgazCHkG5+DoW+Qw==",
+      "size": 99892927,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.54-arm64.dmg",
-        "size": 73678757
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.55-arm64.dmg",
+        "size": 73679652
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.54",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.54.exe",
-      "sha512": "mb8s6jEkN5yNB/bD7fVoDo4CSlJbJae3h7tpipR77+DLdtxMLCcfPT11kE+RLFezxc4Hecgrmv0+AGMOKEXnGg==",
-      "size": 94350756
+      "version": "1.0.55",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.55.exe",
+      "sha512": "DK7zYzd/MkGCq9lDaxHZfwqhPmKIP8RIN7opEphW8ypekhHkOMfjjc9R7kX/ocqZq0CJUrYcBa1dXftz7Ddc+w==",
+      "size": 94351668
     }
   }
 }
