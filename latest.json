@@ -1,24 +1,24 @@
 {
-  "version": "1.0.55",
-  "released_at": "2026-12-18T02:46:20.286Z",
-  "notes": "KEYSTONE can now be your Mac's default web browser (File \u203a Make KEYSTONE Your Default Browser\u2026). Links from Mail, Slack and Messages open in a KEYSTONE tab; Google/Microsoft/Apple sign-ins go to Chrome or Safari.",
+  "version": "1.0.56",
+  "released_at": "2026-12-18T04:54:44.342Z",
+  "notes": "Every Browser tab shows its site's icon. On Windows, KEYSTONE can now be chosen as your web browser (File \u203a Make KEYSTONE Your Default Browser\u2026).",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.55-arm64-mac.zip",
-      "sha512": "4F637JlIoSJAJdZvNKlXU2wT4AHgd65t+jbnlx4OfxX9rFhdXxByLaCEUVg/c7rqMbQrMZtgazCHkG5+DoW+Qw==",
-      "size": 99892927,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.56-arm64-mac.zip",
+      "sha512": "yv1SCozuY12IXtMnbv6H8lLwalppTIhauWxmC4GiUAPqheL05gWdzstDWKvA9P5Bj6o8yFTrNib8gDmfdht4rA==",
+      "size": 99894294,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.55-arm64.dmg",
-        "size": 73679652
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.56-arm64.dmg",
+        "size": 73670925
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.55",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.55.exe",
-      "sha512": "DK7zYzd/MkGCq9lDaxHZfwqhPmKIP8RIN7opEphW8ypekhHkOMfjjc9R7kX/ocqZq0CJUrYcBa1dXftz7Ddc+w==",
-      "size": 94351668
+      "version": "1.0.56",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.56.exe",
+      "sha512": "v/boJL+L+jwfFbTxMpAGP3IIXGLD5rvM8t12EWuz6VFcbA4eIc44ezI49y47SeotyMCZBIZUOwUUKh0doX22jw==",
+      "size": 94353395
     }
   }
 }
