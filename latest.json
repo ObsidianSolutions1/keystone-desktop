@@ -1,24 +1,24 @@
 {
-  "version": "1.0.59",
-  "released_at": "2026-12-18T17:49:09.121Z",
-  "notes": "Passwords: a \ud83d\udd11 button in the Browser's address bar, a 'Bring your passwords over' card on new tabs, and Google Password Manager opens in your own browser \u2014 KEYSTONE picks up the exported file by itself.",
+  "version": "1.0.60",
+  "released_at": "2026-12-18T18:07:27.010Z",
+  "notes": "Passwords: saved logins now offered on every part of a company's site (e.g. NetSuite), never across shared hosting; open tabs update the moment passwords come in.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.59-arm64-mac.zip",
-      "sha512": "k4E+VwwxWYK7oRU5sX1ZbVg3EH32OKrtms0vwAlEKMvg5j3iPdRghbFfwqakw1zDM/FWFx6knBoT8qzeL/Y8mQ==",
-      "size": 100250866,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.60-arm64-mac.zip",
+      "sha512": "56pB+zhhoaNFGl4451XOhyOXW3DnHzSI+OJLArGw6fSgI5esLYtBwVzniKaTVDZVRALUCbrS6ki239QV7yrpaA==",
+      "size": 100251776,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.59-arm64.dmg",
-        "size": 74079160
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.60-arm64.dmg",
+        "size": 74080296
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.59",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.59.exe",
-      "sha512": "wiPaOTugDUpOfMNlaKW3BupxzAMU5bbMzceFQhVazfTfuXsCdbAFkaPEONmHhJORCgnbDsPeDt56XDMRSatiJg==",
-      "size": 94654562
+      "version": "1.0.60",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.60.exe",
+      "sha512": "3vQhr/Ue5X11DtmPbp0oJJUVoL7XvmhTmZJSCP+VNoO3Ja5DK1snHatrAGW9jqN5C4BR+VBZj6275xLyrq6wkw==",
+      "size": 94655443
     }
   }
 }
