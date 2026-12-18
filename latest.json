@@ -1,24 +1,24 @@
 {
-  "version": "1.0.56",
-  "released_at": "2026-12-18T04:54:44.342Z",
-  "notes": "Every Browser tab shows its site's icon. On Windows, KEYSTONE can now be chosen as your web browser (File \u203a Make KEYSTONE Your Default Browser\u2026).",
+  "version": "1.0.57",
+  "released_at": "2026-12-18T09:12:20.664Z",
+  "notes": "Passwords in the KEYSTONE Browser: bring them in from Chrome or Google (File \u203a Passwords\u2026), and sign-ins offer to save and fill.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.56-arm64-mac.zip",
-      "sha512": "yv1SCozuY12IXtMnbv6H8lLwalppTIhauWxmC4GiUAPqheL05gWdzstDWKvA9P5Bj6o8yFTrNib8gDmfdht4rA==",
-      "size": 99894294,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.57-arm64-mac.zip",
+      "sha512": "TWeotvj7TQrpFJ/V4O6mGBHsZX6Pa+pEKp5BoFaQVuSL/cxPeuRNvqaaA6gnugyMR4AmHKjukD/nExw/3EWtLg==",
+      "size": 99904915,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.56-arm64.dmg",
-        "size": 73670925
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.57-arm64.dmg",
+        "size": 73685797
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.56",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.56.exe",
-      "sha512": "v/boJL+L+jwfFbTxMpAGP3IIXGLD5rvM8t12EWuz6VFcbA4eIc44ezI49y47SeotyMCZBIZUOwUUKh0doX22jw==",
-      "size": 94353395
+      "version": "1.0.57",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.57.exe",
+      "sha512": "7zkRx8agKWcqiMG75en809mBFRkp8HOOR4jBwAzWCZQwxFncsblmn2fHYZw3kDc/19kbRpIxzBBn9NAOt5nBTg==",
+      "size": 94361700
     }
   }
 }
