@@ -1,24 +1,24 @@
 {
-  "version": "1.0.61",
-  "released_at": "2026-12-19T00:06:34.700Z",
-  "notes": "Passwords: sign-ins that ask for your email first (Amazon, Google, Microsoft, banks) now offer your saved logins on the email page.",
+  "version": "1.0.62",
+  "released_at": "2026-12-19T00:17:22.692Z",
+  "notes": "Organization tabs and the top bar no longer go dead after using the Browser. Screen recording starts again. From here on, updates are small and take a second.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.61-arm64-mac.zip",
-      "sha512": "E+U4TwwoI2TIWyxkrglGQvJO1GHhJBlXQfxy0bzfE95FTZruGMJWunfhIm0MZgjTaHRiINILQI1vDvYXPj3dTg==",
-      "size": 100252335,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.62-arm64-mac.zip",
+      "sha512": "/Ag3MAq+nXNZf3v5AYtxVYFRZqG1NiIg0CCmFLy5IH/Qr2SJSTcyUl+m9v2kjXlkg96OjBfhJKGptNqpItrkVg==",
+      "size": 100257320,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.61-arm64.dmg",
-        "size": 74072777
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.62-arm64.dmg",
+        "size": 74066737
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.61",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.61.exe",
-      "sha512": "qe03HKa6pyMMcSf0DhaG+N29fOUopMZlRouqvIGutgJuzHO5ucL9RjjYKGJr+OnIRS9m/T1OZx/d/wgXgKUwOA==",
-      "size": 94656082
+      "version": "1.0.62",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.62.exe",
+      "sha512": "osAi4fheyG9tcs29y0DvBvc8MYH0fi9KSe6shmg5z3AwWeMyjvH9HwF5Kqq3p+NQsJCKvMVNTLLVTaR9nkCTvA==",
+      "size": 94659896
     }
   }
 }
