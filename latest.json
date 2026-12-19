@@ -1,24 +1,24 @@
 {
-  "version": "1.0.60",
-  "released_at": "2026-12-18T18:07:27.010Z",
-  "notes": "Passwords: saved logins now offered on every part of a company's site (e.g. NetSuite), never across shared hosting; open tabs update the moment passwords come in.",
+  "version": "1.0.61",
+  "released_at": "2026-12-19T00:06:34.700Z",
+  "notes": "Passwords: sign-ins that ask for your email first (Amazon, Google, Microsoft, banks) now offer your saved logins on the email page.",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.60-arm64-mac.zip",
-      "sha512": "56pB+zhhoaNFGl4451XOhyOXW3DnHzSI+OJLArGw6fSgI5esLYtBwVzniKaTVDZVRALUCbrS6ki239QV7yrpaA==",
-      "size": 100251776,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.61-arm64-mac.zip",
+      "sha512": "E+U4TwwoI2TIWyxkrglGQvJO1GHhJBlXQfxy0bzfE95FTZruGMJWunfhIm0MZgjTaHRiINILQI1vDvYXPj3dTg==",
+      "size": 100252335,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.60-arm64.dmg",
-        "size": 74080296
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.61-arm64.dmg",
+        "size": 74072777
       }
     }
   },
   "win": {
     "x64": {
-      "version": "1.0.60",
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.60.exe",
-      "sha512": "3vQhr/Ue5X11DtmPbp0oJJUVoL7XvmhTmZJSCP+VNoO3Ja5DK1snHatrAGW9jqN5C4BR+VBZj6275xLyrq6wkw==",
-      "size": 94655443
+      "version": "1.0.61",
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/win/KEYSTONE-Setup-1.0.61.exe",
+      "sha512": "qe03HKa6pyMMcSf0DhaG+N29fOUopMZlRouqvIGutgJuzHO5ucL9RjjYKGJr+OnIRS9m/T1OZx/d/wgXgKUwOA==",
+      "size": 94656082
     }
   }
 }
