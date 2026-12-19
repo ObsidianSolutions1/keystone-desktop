@@ -20,5 +20,12 @@
       "sha512": "osAi4fheyG9tcs29y0DvBvc8MYH0fi9KSe6shmg5z3AwWeMyjvH9HwF5Kqq3p+NQsJCKvMVNTLLVTaR9nkCTvA==",
       "size": 94659896
     }
+  },
+  "shell": {
+    "version": "1.0.63",
+    "needs": "1.0.62",
+    "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/shell/KEYSTONE-shell-1.0.63.pack",
+    "sha512": "9SNnYSv1Bz3hGIYGmc/mT0NQsfoBgnYN/HFuh+BKK7rSvH2VyEUjZvHxQdvaxHvskxlGRAbwqd7Ne0ERsQUJHw==",
+    "size": 869376
   }
 }
