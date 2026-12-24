@@ -1,23 +1,23 @@
 {
-  "version": "1.0.62",
-  "released_at": "2026-12-19T00:17:22.692Z",
-  "notes": "Organization tabs and the top bar no longer go dead after using the Browser. Screen recording starts again. From here on, updates are small and take a second.",
+  "version": "1.0.81",
+  "released_at": "2026-12-24T04:26:33.784Z",
+  "notes": "Runs on Intel Macs too; downloads from KEYSTONE's own address",
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.62-arm64-mac.zip",
-      "sha512": "/Ag3MAq+nXNZf3v5AYtxVYFRZqG1NiIg0CCmFLy5IH/Qr2SJSTcyUl+m9v2kjXlkg96OjBfhJKGptNqpItrkVg==",
-      "size": 100257320,
+      "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.81-arm64-mac.zip",
+      "sha512": "20OlcW+HkDBXAm2vMSsQ6+lFPx0wrB7UEui9NHpxWgCO+odp6E6nPji2nXt6lrO7f6JIIWFoEzWJQPdqn3/WWg==",
+      "size": 96983085,
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.62-arm64.dmg",
-        "size": 74066737
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-1.0.81-arm64.dmg",
+        "size": 74044876,
+        "sha512": "3G0y3qKVC5BG2sGxvwdk88PrK5mLO3Zln7QVxuvMUZIkFtfV6fqJInlp5LN6PbJVdR5VIpt+t1roSp7hLq6kkw=="
       }
     },
     "x64": {
-      "version": "1.0.78",
       "dmg": {
-        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.78-x64.dmg",
-        "size": 85800974,
-        "sha512": "7pzgc/EdQuqxbvv4FWfuFbLrbWo0FXymqOyBM6zVj9fL+Ph0qMgpBP+UaK2j605SyzXxv1KOoTko+E1S9tjNJg=="
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-1.0.81-x64.dmg",
+        "size": 85833446,
+        "sha512": "45sPGLFIkTPH6noViYCwu+aYDN6/kiyAGJ1t0czeuVHqRhF7kDPpt2SisTkEfky2SCRyE2mZrYxzAjxG81PEtQ=="
       }
     }
   },
