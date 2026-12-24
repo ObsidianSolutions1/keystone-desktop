@@ -11,6 +11,14 @@
         "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.62-arm64.dmg",
         "size": 74066737
       }
+    },
+    "x64": {
+      "version": "1.0.78",
+      "dmg": {
+        "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/mac/KEYSTONE-1.0.78-x64.dmg",
+        "size": 85800974,
+        "sha512": "7pzgc/EdQuqxbvv4FWfuFbLrbWo0FXymqOyBM6zVj9fL+Ph0qMgpBP+UaK2j605SyzXxv1KOoTko+E1S9tjNJg=="
+      }
     }
   },
   "win": {
