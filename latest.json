@@ -30,10 +30,10 @@
     }
   },
   "shell": {
-    "version": "1.0.97",
+    "version": "1.0.98",
     "needs": "1.0.62",
-    "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/shell/KEYSTONE-shell-1.0.97.pack",
-    "sha512": "bwWmYUaCQAxpXVjBvFP93/+SsZlx/X49xXqOjaMGty62Kdgh12kYly7dcaHE1yQ2yO9i90LmxnDTebb2OLmIUw==",
-    "size": 973854
+    "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/shell/KEYSTONE-shell-1.0.98.pack",
+    "sha512": "2e40VHP1hqTALUyzvo1inMoq6ki+UdzU4wtfxnruhLFYB/4P/sMUvtJO6z6Xlw8bGFlI6FEffRpIevn8LBhD5Q==",
+    "size": 1025755
   }
 }
