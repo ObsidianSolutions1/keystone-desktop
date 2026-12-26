@@ -30,10 +30,25 @@
     }
   },
   "shell": {
-    "version": "1.0.101",
+    "version": "1.0.102",
     "needs": "1.0.62",
-    "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/shell/KEYSTONE-shell-1.0.101.pack",
-    "sha512": "WlgRKx3EB8lyw2gJm7+QI+Zkiy7eGTFvAmPm5dJ1CmOTXvXRRaACqIQdf0xPHbcoq6zCVKJekyOolvr469KZwA==",
-    "size": 1038038
+    "url": "https://raw.githubusercontent.com/ObsidianSolutions1/keystone-desktop/main/shell/KEYSTONE-shell-1.0.102.pack",
+    "sha512": "BBBmQy7K5W1UMqceWSE3tYc8/h7jv8xzqYN35atqCU6LejP6pQPagQZnKgRk/mkcGU5RIz8D20wR0p57JFkdhA==",
+    "size": 1041575
+  },
+  "signin": {
+    "version": "161.0.8219.0-r2",
+    "mac": {
+      "arm64": {
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r2-arm64.pack",
+        "sha512": "Ui88Ai9qc0UBqMdbcYC4bvQhNOsXuyAXCCFwATuB9ko3IJ9KIAXuSyTriGUfdam64zDHgpH6Q7lZrR49S8UDuw==",
+        "size": 108459236
+      },
+      "x64": {
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r2-x64.pack",
+        "sha512": "VkZ4MiZxoWOQhAxaIfC1hzITWyKqztE8X5k93KNwfkLDXt4JbmvWOfPgxgUAgLaV4mStBwNNvshmPeG8LoIdfA==",
+        "size": 129833664
+      }
+    }
   }
 }
