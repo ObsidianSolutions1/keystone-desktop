@@ -37,17 +37,17 @@
     "size": 1045209
   },
   "signin": {
-    "version": "161.0.8219.0-r2",
+    "version": "161.0.8219.0-r3",
     "mac": {
       "arm64": {
-        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r2-arm64.pack",
-        "sha512": "Ui88Ai9qc0UBqMdbcYC4bvQhNOsXuyAXCCFwATuB9ko3IJ9KIAXuSyTriGUfdam64zDHgpH6Q7lZrR49S8UDuw==",
-        "size": 108459236
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r3-arm64.pack",
+        "sha512": "HQ++xtPz0oRjsLoh1AU5cg7CT+wCJlSNqIR2XuzomJ5qnkaKSnrIjnwYOBr2W3EJUzWaEwUM+zRI2x/u8Kp2QA==",
+        "size": 108116464
       },
       "x64": {
-        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r2-x64.pack",
-        "sha512": "VkZ4MiZxoWOQhAxaIfC1hzITWyKqztE8X5k93KNwfkLDXt4JbmvWOfPgxgUAgLaV4mStBwNNvshmPeG8LoIdfA==",
-        "size": 129833664
+        "url": "https://app.obsidiansolutions.global/api/dl/mac/KEYSTONE-signin-161.0.8219.0-r3-x64.pack",
+        "sha512": "rWegmBBfF/BS35nB4Hs5oWB/1LE5YuJGuEn7CoL6EpwQVLI7X2I8zB6bDBtniFgLiZYhTfS8823X6KAZJMslaQ==",
+        "size": 129506356
       }
     }
   }
