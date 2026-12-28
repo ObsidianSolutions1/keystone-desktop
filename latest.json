@@ -49,6 +49,14 @@
         "sha512": "Pz6BNtPQhC2x8FX1hBtN9cPjQYjaG4/TWGIgThiZXzwxdU8Ru8p6pjgGFMNkD/IF2QRzni8/5Sgc7iGBJZF6Iw==",
         "size": 129499496
       }
+    },
+    "win": {
+      "x64": {
+        "version": "161.0.8219.0-r8",
+        "url": "https://app.obsidiansolutions.global/api/dl/win/KEYSTONE-signin-161.0.8219.0-r8-x64.pack",
+        "sha512": "w6SCH25HdcG61XruWz1yLHSdE4pqwAERwG6SA98x5BV9Z+hbIJRvpyybrFshBOXXU+ooGIztrxfwFDYMoa//fQ==",
+        "size": 219401534
+      }
     }
   }
 }
