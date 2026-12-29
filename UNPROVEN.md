@@ -1,0 +1,1 @@
+- 2026-12-29T04:50:46.087Z · 1.0.129 · dd6d8dde6ef5d52d297e2a13 · Every test passed on these exact files on Linux, a real Mac and a real PC (Desktop -> Tests run 52449900083, all 8 test jobs green). Only the last job, which files the proof, was not started: GitHub said an Actions budget is preventing further use.
